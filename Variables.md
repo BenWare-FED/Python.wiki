@@ -15,6 +15,14 @@
 
 A. Integer: Whole numbers
 
+**Styles**
+
+Camal case: areaOfCircle
+
+Pascal case: AreaOfCircle
+
+Snake case: area_of_circle
+
 B. Float: p/q when q doesn't equal zero. Whole number plus a decimal.
 
 2. To store categorical values

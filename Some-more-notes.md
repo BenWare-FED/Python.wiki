@@ -15,3 +15,16 @@ pi * radius * radius = area_circle **WILL NOT WORK**
 "new variable" = int("variable being converted")
 
 "new variable" = str("variable being converted")
+
+
+## How to seperate numbers
+
+ones = num % 10
+
+num = num // 10
+
+tens = num % 10
+
+num = num // 10
+
+repeat as needed

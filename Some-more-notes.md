@@ -8,3 +8,10 @@ pi * radius * radius = area_circle **WILL NOT WORK**
 
 
 
+## Converting data types
+
+"new variable" = float("variable being converted")
+
+"new variable" = int("variable being converted")
+
+"new variable" = str("variable being converted")

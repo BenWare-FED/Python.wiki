@@ -16,6 +16,8 @@ pi * radius * radius = area_circle **WILL NOT WORK**
 
 "new variable" = str("variable being converted")
 
+faster way for inputs is "variable" = int/float(input("message"))
+
 
 ## How to seperate numbers
 

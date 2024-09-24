@@ -1,4 +1,4 @@
-Arithmetic Operators:
+## Arithmetic Operators:
 
 addition = +
 
@@ -25,3 +25,13 @@ less than or equal to = <=
 equal to =  ==  Important note: a single = will be used to assign a variable a value
 
 not equal to !=
+
+## Logical operators
+
+Both inputs and outputs are always booleans
+
+_**and**_: Both inputs must be true for the output to be true
+
+_**or**_: Output is true if one input is true
+
+_**not**_: Output is false if the input is true

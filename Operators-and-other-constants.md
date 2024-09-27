@@ -30,6 +30,8 @@ not equal to !=
 
 Both inputs and outputs are always booleans
 
+make sure that everything is grouped ex if (original_scale == 'C') or (original_scale == 'c'):
+
 _**and**_: Both inputs must be true for the output to be true
 
 _**or**_: Output is true if one input is true

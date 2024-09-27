@@ -6,6 +6,8 @@ Python first computes the value on the right hand side. The value is then assign
 
 pi * radius * radius = area_circle **WILL NOT WORK**
 
+you can put variables inside print statements with {} ex print(f"The input temperature {temperature_check} is below freezing point.")
+
 
 
 ## Converting data types

@@ -1,7 +1,7 @@
 **Variables**: A data storage contains with a label(Identifier) attached. All variables have an identifier, data(value), and a type of data. Python autoassigns type of data.
 
 
-**Identifier**(Label): Name given to the variable.
+**Identifier**(Label)(keywords): Name given to the variable.
 
 **Identifier rules:**
 1. Python is case sensitive. ex pi Pi and PI are all different

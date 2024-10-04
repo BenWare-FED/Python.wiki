@@ -8,6 +8,8 @@ pi * radius * radius = area_circle **WILL NOT WORK**
 
 you can put variables inside print statements with {} ex print(f"The input temperature {temperature_check} is below freezing point.")
 
+variable = input("yadayadayadayadayada").upper makes everything uppercase
+
 
 
 ## Converting data types

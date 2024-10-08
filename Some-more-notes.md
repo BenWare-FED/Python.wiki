@@ -34,3 +34,8 @@ tens = num % 10
 num = num // 10
 
 repeat as needed
+
+## How to limit decimal places
+
+print(f"I am limiting decimals in {round(variable,2)}     rounds to two decimal places
+print("I am limiting decimals in", round(variable, 19))

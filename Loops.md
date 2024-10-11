@@ -42,3 +42,9 @@ while(num_1 <= 10):
      print(num_1)
 
      num_1 = num_1 + 1      can also be written as num_1 += 1
+
+## Types of Loops
+
+while loop: Keeps going while a condition is met.
+
+for loop: Position index called i.

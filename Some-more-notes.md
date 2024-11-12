@@ -39,3 +39,13 @@ repeat as needed
 
 print(f"I am limiting decimals in {round(variable,2)}     rounds to two decimal places
 print("I am limiting decimals in", round(variable, 19))
+
+## Just some list notes
+
+list = [10,15,18,19,20]
+
+j=1
+
+print(list[j]) will print the item in the list that is in index space 1 which is 15
+
+print(list[j + 1]) will print the item in the list that is in the index space 2 because j is one and one is being added to it. print is 18
